@@ -1,0 +1,4 @@
+interface:
+  display_name: "七猫QC审稿"
+  short_description: "按七猫签约口径审稿打分，定位开篇钩子、主线、情绪和表达清晰度问题"
+  default_prompt: "请用七猫QC审稿技能审读这份小说开篇，给出10分制评分、签约概率、主要扣分项和可执行修改建议。"
